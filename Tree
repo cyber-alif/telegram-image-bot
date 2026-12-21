@@ -1,9 +1,0 @@
-.
-├── .env.example
-├── .gitignore
-├── Dockerfile
-├── render.yaml
-├── requirements.txt
-├── bot.py
-├── identity.py        # face detect + mask builder
-└── health.py          # Flask /health for UptimeRobot
